@@ -35,7 +35,7 @@ Gastrointestinal polyp detection is challenging due to complex morphologies, div
 | **Small/Atypical Polyp Detection** | Base | **+17.8%** | `+ 17.8%` |
 | **Feature Response Intensity** | Base | **+23.5%** | `+ 23.5%` |
 
-*(Evaluated empirically on benchmark datasets including CVC-ClinicDB and Kvasir-SEG)*
+*(Evaluated empirically on benchmark dataset Kvasir-SEG)*
 
 ---
 
